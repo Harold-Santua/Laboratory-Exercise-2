@@ -1,0 +1,50 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+
+/* NAVBAR */
+
+.navbar {
+    background: #111827;
+    color: white;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar nav a {
+    color: white;
+    margin-left: 15px;
+    text-decoration: none;
+}
+
+
+/* HOME */
+
+.home {
+    text-align: center;
+    padding: 50px;
+    background: #f3f4f6;
+}
+
+
+/* CONTACT */
+
+.contact {
+    background: #f3f4f6;
+    padding: 40px;
+    text-align: center;
+}
+
+
+/* FOOTER */
+
+.footer {
+    background: #111827;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}

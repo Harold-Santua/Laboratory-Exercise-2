@@ -1,0 +1,26 @@
+<!-- CART SUMMARY (always visible for testing) -->
+<section class="cart-summary">
+    <h3>Items in Cart: {{ cart.length }}</h3>
+    <h3>Total Price: ₱{{ totalPrice }}</h3>
+</section>
+
+
+<!-- PRODUCTS SECTION -->
+<section id="products" class="products">
+    <h2>Our Products</h2>
+
+    <div class="product-container">
+        <div class="product-card" *ngFor="let product of products">
+            <img [src]="'/' + product.image" alt="{{ product.name }}">
+            <h3>{{ product.name }}</h3>
+            <p>{{ product.description }}</p>
+            <p class="price">₱{{ product.price }}</p>
+            <p>Stock: {{ product.stock }}</p>
+
+            <button (click)="addToCart(product)" [disabled]="product.stock === 0" [ngClass]="{'out-btn': product.stock === 0}">
+              {{ product.stock > 0 ? 'Add to Cart' : 'Out of Stock' }}
+            </button>
+
+        </div>
+    </div>
+</section>
